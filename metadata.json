@@ -1,0 +1,6 @@
+{
+  "name": "SIPENA CBT - SMP Negeri 2 Darmaraja",
+  "description": "Sistem Informasi Penilaian dan Asesmen (Computer Based Test) formatif dan sumatif SMP Negeri 2 Darmaraja, Kabupaten Sumedang, Jawa Barat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
